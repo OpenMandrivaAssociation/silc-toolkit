@@ -12,10 +12,10 @@
 Summary:	SILC toolkit
 Name:		silc-toolkit
 Version:	1.1.12
-Release:	8
+Release:	9
 License:	GPLv2
 Group:		Networking/Chat
-URL:		https://silcnet.org/
+URL:		https://directory.fsf.org/wiki/SILC_Toolkit
 Source0:	http://silcnet.org/download/toolkit/sources/%{name}-%{version}.tar.gz
 Patch1:		silc-toolkit-1.1.12-clang.patch
 Patch2:		silc-toolkit-1.1.5-docinst.patch
